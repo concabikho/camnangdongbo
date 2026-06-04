@@ -1,0 +1,12 @@
+{
+  "name": "pubg-mobile-wiki-scripts",
+  "version": "1.0.0",
+  "description": "Kịch bản tự động hóa đồng bộ dữ liệu cho PUBG Mobile Wiki Hub",
+  "main": "sync-weapons.js",
+  "scripts": {
+    "sync": "node sync-weapons.js"
+  },
+  "dependencies": {},
+  "author": "Solution Architect & Tech Lead",
+  "license": "MIT"
+}

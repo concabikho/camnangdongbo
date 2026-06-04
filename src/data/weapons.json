@@ -1,0 +1,72 @@
+[
+  {
+    "id": "w_m416",
+    "name": "M416",
+    "category": "AR",
+    "tier": "A",
+    "description": "Vũ khí quốc dân với độ ổn định cao, cực kỳ đa dụng trong mọi cự ly cho Đồng Bo.",
+    "ammo_type": "5.56mm",
+    "base_stats": {
+      "damage": 41,
+      "fire_rate": 0.086,
+      "bullet_speed": 880,
+      "reload_time_seconds": 2.1,
+      "recoil_vertical": 25,
+      "recoil_horizontal": 12
+    },
+    "magazine": {
+      "base_capacity": 30,
+      "extended_capacity": 40
+    },
+    "optimal_combos": [
+      {
+        "scenario": "Sấy Xa (Mid-Long Range Spray)",
+        "attachments": {
+          "muzzle": "Compensator (Nòng giảm giật)",
+          "grip": "Half Grip (Tay cầm nửa) / Angled Grip (Tay cầm chéo)",
+          "stock": "Tactical Stock (Báng súng)",
+          "scope": "6x Scope (Thu về 3x)"
+        },
+        "pros": "Giảm giật dọc tối đa, giữ tâm ổn định khi sấy liên thanh.",
+        "cons": "Không giấu tia lửa đạn."
+      }
+    ],
+    "image_url": "/images/weapons/m416.webp",
+    "last_updated": "2026-06-04"
+  },
+  {
+    "id": "w_akm",
+    "name": "AKM",
+    "category": "AR",
+    "tier": "A",
+    "description": "Sát thương cận chiến cực mạnh nhưng độ giật lớn, đòi hỏi kỹ năng ghìm tâm tốt.",
+    "ammo_type": "7.62mm",
+    "base_stats": {
+      "damage": 47,
+      "fire_rate": 0.1,
+      "bullet_speed": 715,
+      "reload_time_seconds": 2.9,
+      "recoil_vertical": 38,
+      "recoil_horizontal": 18
+    },
+    "magazine": {
+      "base_capacity": 30,
+      "extended_capacity": 40
+    },
+    "optimal_combos": [
+      {
+        "scenario": "Cận Chiến (Close Range)",
+        "attachments": {
+          "muzzle": "Compensator (Nòng giảm giật)",
+          "grip": "None (Không hỗ trợ)",
+          "stock": "None (Không hỗ trợ)",
+          "scope": "Red Dot Sight"
+        },
+        "pros": "Tối ưu hóa sát thương đầu ra cực mạnh trong cự ly < 50m.",
+        "cons": "Độ giật cực kỳ khó kiểm soát khi bắn xa."
+      }
+    ],
+    "image_url": "/images/weapons/akm.webp",
+    "last_updated": "2026-06-04"
+  }
+]
